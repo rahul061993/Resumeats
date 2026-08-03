@@ -1,0 +1,6 @@
+{
+  "name": "Resume Builder & ATS Optimizer",
+  "description": "Interactive Resume Builder with AI-powered ATS scoring, Job Description matching, tailored optimization suggestions, and multi-format download capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
