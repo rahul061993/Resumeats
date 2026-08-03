@@ -129,9 +129,9 @@ export default function App() {
             </div>
             <div>
               <h1 className="text-base font-extrabold tracking-tight text-white flex items-center gap-2">
-                Resume Builder & ATS Optimizer
+                BYOR - Build Your Own Resume
               </h1>
-              <p className="text-[11px] text-slate-400 hidden sm:block">AI-Powered Resume Creation, Cloud Storage & Instant Downloads</p>
+              <p className="text-[11px] text-slate-400 hidden sm:block">AI-Powered Resume Creation</p>
             </div>
           </div>
 
@@ -162,7 +162,7 @@ export default function App() {
               }`}
             >
               <QrCode className="w-4 h-4" />
-              <span className="hidden md:inline">{currentUser.isPremium ? 'Pass Active' : 'UPI Pay Pass (₹49)'}</span>
+              <span className="hidden md:inline">{currentUser.isPremium ? 'Pass Active' : 'Subscription Pass (₹49)'}</span>
             </button>
 
             <button
